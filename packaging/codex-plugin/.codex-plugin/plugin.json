@@ -1,29 +1,29 @@
 {
-  "name": "placeholder-skill",
+  "name": "codex-skills",
   "version": "0.1.0",
-  "description": "Placeholder plugin manifest for a generated agent skill.",
+  "description": "Codex-compatible skill authoring and maintenance workflow.",
   "author": {
-    "name": "Template Author"
+    "name": "P-M-Ferreira"
   },
-  "homepage": "https://github.com/OWNER/REPOSITORY",
-  "repository": "https://github.com/OWNER/REPOSITORY",
+  "homepage": "https://github.com/P-M-Ferreira/PMF",
+  "repository": "https://github.com/P-M-Ferreira/PMF",
   "keywords": [
     "agent-skill",
     "codex-plugin"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Placeholder Skill",
-    "shortDescription": "Placeholder skill package generated from the template.",
-    "longDescription": "Replace this manifest when the agent generates the real skill.",
-    "developerName": "Template Author",
+    "displayName": "Codex Skills",
+    "shortDescription": "Codex-compatible skill authoring and maintenance workflow.",
+    "longDescription": "Helps agents create and maintain Codex-compatible skills, references, fixtures, and packaging metadata.",
+    "developerName": "P-M-Ferreira",
     "category": "Productivity",
     "capabilities": [
       "Write"
     ],
-    "websiteURL": "https://github.com/OWNER/REPOSITORY",
+    "websiteURL": "https://github.com/P-M-Ferreira/PMF",
     "defaultPrompt": [
-      "Build the skill from intake."
+      "Create or maintain a Codex skill package."
     ],
     "brandColor": "#2563EB"
   }
