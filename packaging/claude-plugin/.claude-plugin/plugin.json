@@ -1,12 +1,12 @@
 {
-  "name": "placeholder-skill",
+  "name": "codex-skills",
   "version": "0.1.0",
-  "description": "Placeholder plugin manifest for a generated agent skill.",
+  "description": "Codex-compatible skill authoring and maintenance workflow.",
   "author": {
-    "name": "Template Author"
+    "name": "P-M-Ferreira"
   },
-  "homepage": "https://github.com/OWNER/REPOSITORY",
-  "repository": "https://github.com/OWNER/REPOSITORY",
+  "homepage": "https://github.com/P-M-Ferreira/PMF",
+  "repository": "https://github.com/P-M-Ferreira/PMF",
   "keywords": [
     "agent-skill",
     "claude-plugin"
